@@ -1,5 +1,8 @@
 # Happy Farm
 
+[![tests](https://github.com/MOS92400/happy-farm/actions/workflows/tests.yml/badge.svg)](https://github.com/MOS92400/happy-farm/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A farm simulation in C++17. It is a small example of object-oriented programming: animals and people share base classes, and the farm works with them without knowing their exact type.
 
 Each month the vet heals animals, healthy animals produce, crops grow, field workers harvest, engineers cultivate land or build animal houses, everything is sold and wages are paid.
@@ -35,4 +38,13 @@ Prices and wages are made up. Change them in `farm.hpp`.
 
 The project started from an exercise in an object-oriented programming course.
 
-MIT license.
+## About this project
+
+Part of a set of open projects covering one university subject each, listed at
+[subjects explained](https://github.com/MOS92400/subjects-explained). Field: Programming in C++.
+
+**Keywords:** C++, object oriented programming, inheritance, polymorphism, simulation, beginner project, makefile.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
